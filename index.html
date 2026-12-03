@@ -359,6 +359,21 @@
       </figure>
     </section>
 
+    <!-- Explore my work: one map of the other sites -->
+    <section class="sec explore" id="explore" aria-labelledby="explore-h" style="--hl: var(--c-orange)">
+      <div class="wrap">
+        <h2 class="reveal" id="explore-h"><span>Explore my work</span></h2>
+        <ul class="tiles reveal">
+          <li><a href="https://research.ajmal.science/" style="--t: var(--c-cyan)"><b>Research</b><span>molecules, computed, and the noise graph project</span></a></li>
+          <li><a href="https://edu.ajmal.science/" style="--t: var(--c-orange)"><b>Interactive learning</b><span>physics tools for classrooms</span></a></li>
+          <li><a href="https://labs.ajmal.science/" style="--t: var(--c-green)"><b>Lab notebook</b><span>lab rotations and research projects, written up</span></a></li>
+          <li><a href="https://community.ajmal.science/" style="--t: var(--c-magenta)"><b>Community</b><span>free groups I run, in Kerala and online</span></a></li>
+          <li><a href="https://careers.ajmal.science/" style="--t: var(--c-violet)"><b>Physics careers</b><span>what I've learned on my own path</span></a></li>
+          <li><a href="https://quantumx.ventures/" rel="noopener" style="--t: var(--c-yellow)"><b>QuantumX</b><span>the company I'm building with two friends</span></a></li>
+        </ul>
+      </div>
+    </section>
+
     <!-- Research -->
     <section class="sec" id="research" style="--hl: var(--c-cyan)">
       <svg class="float f-psi" data-speed="0.1" viewBox="0 0 60 60" aria-hidden="true">
@@ -668,12 +683,12 @@
       </div>
       <!-- 4. a pendulum you can drag -->
       <figure class="lab wrap reveal" id="pendulum">
-        <svg viewBox="0 0 300 160" role="img" aria-label="A pendulum. Drag the bob and let go to watch it swing.">
+        <svg viewBox="0 0 300 160" role="group" aria-label="A pendulum. Drag the bob and let go to watch it swing.">
           <path d="M110 14 L150 15 L190 14" fill="none" stroke="currentColor" stroke-width="2.2" filter="url(#wobble)" />
           <path d="M120 14 l-8 -8 M140 14 l-8 -8 M160 14 l-8 -8 M180 14 l-8 -8" stroke="currentColor" stroke-width="1.3" />
           <path class="p-trail" d="" fill="none" />
           <line class="p-rod" x1="150" y1="14" x2="150" y2="134" stroke="currentColor" stroke-width="1.8" />
-          <circle class="p-bob" cx="150" cy="134" r="13" fill="var(--c-orange)" stroke="currentColor" stroke-width="1.8" tabindex="0" aria-label="Pendulum bob. Drag it, or use the arrow keys to push it." />
+          <circle class="p-bob" cx="150" cy="134" r="13" fill="var(--c-orange)" stroke="currentColor" stroke-width="1.8" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="-80" aria-valuemax="80" aria-valuenow="0" aria-valuetext="hanging straight down" aria-label="Pendulum bob. Drag it, or use the left and right arrow keys to push it." />
         </svg>
         <figcaption><b>fig. 6</b> · pendulum, L = 0.5 m. <span class="p-out" aria-live="polite"></span>
           <span class="lab-hint">pull it far and the period gets longer than the formula says. the formula is only exact for small swings.</span></figcaption>

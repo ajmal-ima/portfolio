@@ -82,7 +82,7 @@ a:hover { text-decoration-thickness: 2px; }
 .name-mark { font-family: var(--hand); font-weight: 700; font-size: 1.6rem; color: var(--ink); text-decoration: none; line-height: 1.1; }
 .name-mark span { color: var(--c-magenta); }
 .top nav { display: flex; flex-wrap: wrap; gap: 0 .9rem; }
-.top nav a { font-family: var(--hand); font-size: 1.3rem; color: var(--soft); text-decoration: none; white-space: nowrap; }
+.top nav a { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--hand); font-size: 1.3rem; color: var(--soft); text-decoration: none; white-space: nowrap; }
 .top nav a:hover { color: var(--ink); }
 /* small sticky-note link to consult.ajmal.science: top right on every screen */
 .consult-tag {
@@ -545,3 +545,20 @@ h3 { font-size: 1.05rem; font-weight: 600; margin: 1.8rem 0 .5rem; }
 main { overflow-x: clip; }
 .ml-note { font-family: "Manjari", var(--hand); font-size: 1.35rem; color: var(--c-magenta); transform: rotate(-1.5deg); margin-top: .4rem; }
 .ml-note span { font-family: var(--hand); font-size: 1.1rem; color: var(--soft); }
+
+/* explore my work: six small index cards, two per row on phones */
+.tiles { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.tiles a {
+  display: flex; flex-direction: column; gap: .2rem; height: 100%; min-height: 88px; padding: .7rem .8rem .75rem;
+  color: var(--ink); text-decoration: none; background: var(--paper);
+  border: 2px solid var(--ink); border-top: 6px solid var(--t);
+  border-radius: 10px 4px 9px 5px / 5px 9px 4px 10px; box-shadow: 3px 3px 0 color-mix(in srgb, var(--ink) 20%, transparent);
+  transition: transform .15s ease;
+}
+.tiles b { font-family: var(--hand); font-size: 1.45rem; line-height: 1.05; }
+.tiles b::after { content: "\00a0→"; color: var(--soft); font-size: .9em; }
+.tiles span { font-size: .9rem; color: var(--soft); line-height: 1.35; }
+.tiles a:hover { transform: rotate(-.8deg) translateY(-2px); }
+.tiles a:focus-visible { outline: 3px solid var(--c-cyan); outline-offset: 3px; }
+@media (min-width: 760px) { .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; } }
+@media (prefers-reduced-motion: reduce) { .tiles a { transition: none; } .tiles a:hover { transform: none; } }

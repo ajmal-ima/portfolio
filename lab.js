@@ -162,7 +162,15 @@
       var x = px + Lpx * Math.sin(th), y = py + Lpx * Math.cos(th);
       rod.setAttribute("x2", x); rod.setAttribute("y2", y);
       bob.setAttribute("cx", x); bob.setAttribute("cy", y);
+      // tell assistive tech where the bob is (whole degrees, so it isn't chatty)
+      var deg = Math.round(th * 180 / Math.PI);
+      if (deg !== lastDeg) {
+        lastDeg = deg;
+        bob.setAttribute("aria-valuenow", deg);
+        bob.setAttribute("aria-valuetext", deg === 0 ? "hanging straight down" : Math.abs(deg) + " degrees to the " + (deg < 0 ? "left" : "right"));
+      }
     }
+    var lastDeg = 0;
     function toLocal(ev) {
       var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
       return pt.matrixTransform(svg.getScreenCTM().inverse());
@@ -177,12 +185,13 @@
       if (!dragging) return;
       var p = toLocal(ev); th = Math.max(-1.4, Math.min(1.4, Math.atan2(p.x - px, p.y - py))); w = 0; place();
     });
-    function release() { if (!dragging) return; dragging = false; last = performance.now(); requestAnimationFrame(tick); }
+    function release() { if (!dragging) return; dragging = false; if (!running) { running = true; last = performance.now(); requestAnimationFrame(tick); } }
     bob.addEventListener("pointerup", release);
     bob.addEventListener("pointercancel", release);
     // keyboard: arrows nudge the pendulum
     bob.addEventListener("keydown", function (ev) {
-      if (ev.key === "ArrowLeft" || ev.key === "ArrowRight") { w += ev.key === "ArrowLeft" ? -1.5 : 1.5; last = performance.now(); requestAnimationFrame(tick); ev.preventDefault(); }
+      if (ev.key === "ArrowLeft" || ev.key === "ArrowRight") { w += ev.key === "ArrowLeft" ? -1.5 : 1.5; ev.preventDefault();
+        if (!running) { running = true; last = performance.now(); requestAnimationFrame(tick); } }   // one animation loop, however many key presses
     });
     var running = false;
     function tick(now) {
