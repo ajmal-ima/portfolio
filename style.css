@@ -127,6 +127,32 @@ h1 {
 .where { margin-top: 1rem; font-family: var(--hand); font-size: 1.35rem; color: var(--soft); }
 .where::before { content: "⌖ "; color: var(--c-orange); }
 
+/* hero calls to action: two hand-drawn buttons and a pencilled link */
+.hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem 1rem; margin: 1.4rem 0 .4rem; }
+.cta {
+  display: inline-flex; align-items: center; min-height: 48px; padding: .55rem 1.1rem .6rem;
+  font: 600 1.02rem/1.2 var(--text); text-decoration: none;
+  border: 2px solid var(--ink); border-radius: 12px 5px 10px 6px / 6px 10px 5px 12px;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.cta-main { color: var(--paper); background: var(--ink); box-shadow: 3px 3px 0 var(--c-cyan); }
+.cta-alt { color: var(--ink); background: var(--paper); box-shadow: 3px 3px 0 var(--c-yellow); }
+.cta:hover { transform: translate(-1px, -1px) rotate(-.6deg); box-shadow: 5px 5px 0 var(--c-orange); text-decoration: none; }
+.cta:active { transform: translate(2px, 2px); box-shadow: none; }
+.cta:focus-visible, .cta-talk:focus-visible { outline: 3px solid var(--c-cyan); outline-offset: 3px; }
+.cta-talk {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 .2rem;
+  font-family: var(--hand); font-size: 1.4rem; font-weight: 700; color: var(--c-magenta);
+  text-decoration: underline wavy color-mix(in srgb, var(--c-magenta) 55%, transparent); text-underline-offset: 6px; text-decoration-thickness: 1.5px;
+}
+.cta-talk:hover { color: var(--ink); }
+@media (max-width: 520px) {
+  .hero-cta { flex-direction: column; align-items: stretch; gap: .75rem; }
+  .cta { justify-content: center; text-align: center; }
+  .cta-talk { align-self: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) { .cta { transition: none; } .cta:hover { transform: none; } }
+
 .portrait { position: relative; max-width: 380px; margin: 0 auto; width: calc(100% - 28px); }
 .portrait img {
   position: relative; z-index: 1; display: block; width: 100%; height: auto;
