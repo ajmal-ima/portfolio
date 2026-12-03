@@ -84,6 +84,22 @@ a:hover { text-decoration-thickness: 2px; }
 .top nav { display: flex; flex-wrap: wrap; gap: 0 .9rem; }
 .top nav a { font-family: var(--hand); font-size: 1.3rem; color: var(--soft); text-decoration: none; white-space: nowrap; }
 .top nav a:hover { color: var(--ink); }
+/* small sticky-note link to consult.ajmal.science: top right on every screen */
+.consult-tag {
+  order: 3; margin-left: auto; align-self: center;
+  font-family: var(--hand); font-size: 1.15rem; font-weight: 700; line-height: 1; white-space: nowrap;
+  color: #23211e; text-decoration: none; padding: .28rem .6rem .32rem;
+  background: color-mix(in srgb, var(--c-yellow) 85%, transparent);
+  border: 1.5px solid currentColor; border-radius: 3px 6px 4px 7px; transform: rotate(-2deg);
+  box-shadow: 2px 2px 0 rgba(0,0,0,.25);
+}
+.consult-tag::after { content: " →"; }
+.consult-tag:hover { transform: rotate(0deg); }
+@media (max-width: 520px) {
+  .top-inner .name-mark { order: 1; }
+  .consult-tag { order: 2; font-size: 1.02rem; }
+  .top nav { order: 3; width: 100%; }
+}
 /* phones: keep all six links on one line */
 @media (max-width: 520px) {
   .top nav { flex-wrap: nowrap; gap: 0 .55rem; }
@@ -351,6 +367,12 @@ h3 { font-size: 1.05rem; font-weight: 600; margin: 1.8rem 0 .5rem; }
 }
 .launch:active { transform: translate(2px, 2px); box-shadow: none; }
 .launch-note { display: block; }
+/* real next step under the catapult: always there, it glows once the hello lands */
+.real-one { display: block; margin-top: .35rem; font-size: 1.25rem; color: var(--soft); }
+.real-one a { color: var(--ink); background: linear-gradient(transparent 60%, color-mix(in srgb, var(--c-yellow) 70%, transparent) 60%); text-decoration: none; padding: 0 .1rem; }
+.real-one.lit a { animation: real-glow 1.6s ease-out 1; }
+@keyframes real-glow { 0% { background-color: color-mix(in srgb, var(--c-yellow) 80%, transparent); } 100% { background-color: transparent; } }
+@media (prefers-reduced-motion: reduce) { .real-one.lit a { animation: none; } }
 @media (min-width: 760px) {
   .machine { display: flex; align-items: center; gap: 1.5rem; }
   .machine svg { flex: 0 0 340px; }
