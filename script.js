@@ -203,7 +203,8 @@
         trace.setAttribute("d", pts);
         if (t < T) { requestAnimationFrame(step); return; }
         bin.classList.remove("hit"); void bin.getBBox(); bin.classList.add("hit");
-        note.textContent = shots === 1 ? "landed. now try the real one ↓" : "landed again. range = " + (xt - x0) + " px, no air resistance.";
+        note.textContent = shots === 1 ? "landed. now send a real one ↓" : "landed again. range = " + (xt - x0) + " px, no air resistance.";
+        var real = q(cat, ".real-one"); if (real) { real.classList.remove("lit"); void real.offsetWidth; real.classList.add("lit"); }
         setTimeout(function () {
           arm.style.transform = "";
           ball.setAttribute("cx", x0); ball.setAttribute("cy", y0);
