@@ -367,9 +367,9 @@ h3 { font-size: 1.05rem; font-weight: 600; margin: 1.8rem 0 .5rem; }
 .stars-found.done { box-shadow: 3px 3px 0 var(--c-magenta); max-width: calc(100vw - 28px); }
 
 @media (min-width: 760px) {
-  .snaps { display: block; columns: 4 200px; column-gap: 1.6rem; overflow: visible; }
-  .snap { break-inside: avoid; margin-bottom: 2rem; display: inline-block; width: 100%; }
-  .snap img { max-height: none; }
+  /* one row of photos on desktop, all cropped to the same height, so a strip is a strip and not a wall */
+  .snaps { grid-auto-flow: row; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); grid-auto-columns: auto; gap: 1.4rem; overflow: visible; padding-bottom: .4rem; }
+  .snap img { height: 230px; max-height: none; object-fit: cover; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -538,6 +538,13 @@ h3 { font-size: 1.05rem; font-weight: 600; margin: 1.8rem 0 .5rem; }
 .js .path.reveal li:nth-child(3) .sketch g { transition-delay: 1.2s; }
 .flame { animation: flicker .4s ease-in-out infinite alternate; transform-origin: 180px 46px; }
 @keyframes flicker { to { transform: scaleY(1.5); } }
+/* phones: the three sketches sit side by side and swipe, like the photo strips */
+@media (max-width: 759px) {
+  .path { grid-auto-flow: column; grid-auto-columns: 64%; gap: 2.2rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 4px .8rem; scrollbar-width: thin; max-width: none !important; }
+  .path li { scroll-snap-align: start; }
+  .path svg { max-width: 200px; }
+  .path li:not(:last-child)::after { right: -1.9rem; bottom: auto; top: 28%; transform: none; }
+}
 @media (min-width: 760px) {
   .path { grid-template-columns: repeat(3, 1fr); max-width: none !important; }
   .path li:not(:last-child)::after { right: -1.1rem; bottom: auto; top: 30%; transform: none; }
