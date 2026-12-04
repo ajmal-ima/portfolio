@@ -306,7 +306,7 @@
 
       <!-- Snapshots. Add more with tools/make_images.py, then copy a <li class="snap"> block. -->
       <div class="wrap">
-        <ul class="snaps reveal" aria-label="Off the clock">
+        <ul class="snaps reveal" aria-label="Snapshots">
           <li class="snap" style="--r: -3deg; --hl2: var(--c-orange)">
             <picture>
               <source type="image/webp" srcset="img/cave-480.webp 480w, img/cave-900.webp 900w" sizes="(min-width: 760px) 250px, 62vw" />
@@ -336,27 +336,38 @@
             <p>a tower, a hill, good clouds</p>
             <button class="star" style="--x: 80%; --y: -6%" aria-label="Hidden photon 2"><svg><use href="#star" /></svg></button>
           </li>
+          <li class="snap" style="--r: -3deg; --hl2: var(--c-orange)">
+            <picture>
+              <source type="image/webp" srcset="img/desk-office-480.webp 480w, img/desk-office-900.webp 900w" sizes="(min-width: 760px) 250px, 62vw" />
+              <img src="img/desk-office-900.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Ajmal working on a sticker-covered laptop at an office desk, a notebook open beside him." />
+            </picture>
+            <p>where the calculations happen</p>
+          </li>
+          <li class="snap" style="--r: 2deg; --hl2: var(--c-green)">
+            <picture>
+              <source type="image/webp" srcset="img/desk-home-480.webp 480w, img/desk-home-900.webp 900w" sizes="(min-width: 760px) 250px, 62vw" />
+              <img src="img/desk-home-900.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Ajmal at home, chin on hand, reading his laptop screen." />
+            </picture>
+            <p>thinking it through at home</p>
+          </li>
         </ul>
       </div>
 
-      <figure class="machine wrap reveal" data-machine="pulley">
-        <svg viewBox="0 0 300 190" role="img" aria-label="A hand-drawn pulley with two weights that move as you scroll">
-          <g class="ink" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" filter="url(#wobble)">
-            <path d="M60 12 H240" /><path d="M70 12 l-8 -8 M90 12 l-8 -8 M110 12 l-8 -8 M130 12 l-8 -8 M150 12 l-8 -8 M170 12 l-8 -8 M190 12 l-8 -8 M210 12 l-8 -8 M230 12 l-8 -8" stroke-width="1.4" />
-            <path d="M150 12 V32" />
-          </g>
-          <g class="wheel" filter="url(#wobble)">
-            <circle cx="150" cy="50" r="20" fill="var(--c-yellow)" fill-opacity=".55" stroke="currentColor" stroke-width="2.2" />
-            <path d="M150 30 V70 M130 50 H170 M136 36 L164 64 M164 36 L136 64" stroke="currentColor" stroke-width="1.4" />
-            <circle cx="150" cy="50" r="3" fill="currentColor" />
-          </g>
-          <line class="rope-l" x1="130" y1="50" x2="130" y2="120" stroke="currentColor" stroke-width="1.8" />
-          <line class="rope-r" x1="170" y1="50" x2="170" y2="100" stroke="currentColor" stroke-width="1.8" />
-          <g class="mass-l"><rect x="112" y="0" width="36" height="30" rx="3" fill="var(--c-magenta)" filter="url(#crayon)" /><text x="130" y="21" class="fig-label dark" text-anchor="middle">m</text></g>
-          <g class="mass-r"><rect x="155" y="0" width="30" height="26" rx="3" fill="var(--c-cyan)" filter="url(#crayon)" /><text x="170" y="19" class="fig-label dark" text-anchor="middle">m</text></g>
-        </svg>
-        <figcaption><b>fig. 1</b> · pulley. scroll, and the masses trade places.</figcaption>
-      </figure>
+    </section>
+
+    <!-- Explore my work: one map of the other sites -->
+    <section class="sec explore" id="explore" aria-labelledby="explore-h" style="--hl: var(--c-orange)">
+      <div class="wrap">
+        <h2 class="reveal" id="explore-h"><span>Explore my work</span></h2>
+        <ul class="tiles reveal">
+          <li><a href="https://research.ajmal.science/" style="--t: var(--c-cyan)"><b>Research</b><span>molecules, computed, and the noise graph project</span></a></li>
+          <li><a href="https://edu.ajmal.science/" style="--t: var(--c-orange)"><b>Interactive learning</b><span>physics tools for classrooms</span></a></li>
+          <li><a href="https://labs.ajmal.science/" style="--t: var(--c-green)"><b>Lab notebook</b><span>lab rotations and research projects, written up</span></a></li>
+          <li><a href="https://community.ajmal.science/" style="--t: var(--c-magenta)"><b>Community</b><span>free groups I run, in Kerala and online</span></a></li>
+          <li><a href="https://careers.ajmal.science/" style="--t: var(--c-violet)"><b>Physics careers</b><span>what I've learned on my own path</span></a></li>
+          <li><a href="https://quantumx.ventures/" rel="noopener" style="--t: var(--c-yellow)"><b>QuantumX</b><span>the company I'm building with two friends</span></a></li>
+        </ul>
+      </div>
     </section>
 
     <!-- Research -->
@@ -392,36 +403,13 @@
         </div>
 
         <div class="reveal">
-          <h3>Before that</h3>
+          <h3>Papers and talks</h3>
           <p>
-            My M.Sc. thesis at VIT, <em>Decoherence in Quantum Communication
-            Protocols</em> (2021), looked at how noise and entanglement affect
-            bidirectional quantum communication between non-maximally entangled
-            parties, using noise models and fidelity calculations.
+            A journal article from my PhD work is accepted and in press. Before
+            that: three conference talks on quantum communication and DFT, and an
+            M.Sc. thesis on decoherence in quantum communication (VIT, 2021).
           </p>
-        </div>
-
-        <div class="reveal">
-          <h3>Papers and conference talks</h3>
-          <ul class="list">
-            <li>
-              <span class="t">Advancing Materials Science: A Synergistic Review of Quantum Computing and ML in Density Functional Theory</span>
-              <span class="m">ICNMD-24, KARE · 2024</span>
-              <details class="margin-note"><summary>what this means ✎</summary><p>Density functional theory (DFT) is how we compute what the electrons in a molecule or material are doing. It works well, but it gets expensive fast. This review looks at where quantum computers and machine learning could make those calculations cheaper or more accurate.</p></details>
-            </li>
-            <li>
-              <span class="t">Effect of Damping in a Non-Maximally Entangled Bidirectional Quantum Communication Protocol</span>
-              <span class="m">21st ICSET, VIT · 2020</span>
-              <details class="margin-note"><summary>what this means ✎</summary><p>Two people send quantum information to each other at the same time, using shared entangled particles. Real channels lose energy (damping). We worked out how much that loss spoils the result when the shared entanglement isn't perfect to begin with.</p></details>
-            </li>
-            <li>
-              <span class="t">Controller-Independent Bidirectional Quantum Communication Using Entanglement Swapping</span>
-              <span class="m">19th ICSET, VIT · 2019</span>
-              <details class="margin-note"><summary>what this means ✎</summary><p>In many two-way quantum communication schemes, a third person, the controller, has to help finish the exchange. This scheme uses entanglement swapping so the exchange doesn't depend on a controller.</p></details>
-            </li>
-          </ul>
-          <p class="tools"><span>tools I use</span> Python, Qiskit, Quantum ESPRESSO, MATLAB, COMSOL, LaTeX, Linux</p>
-          <p><a class="more" href="https://research.ajmal.science/">more on research.ajmal.science →</a></p>
+          <p><a class="more" href="https://research.ajmal.science/#papers">papers, talks and plain-language notes →</a></p>
         </div>
 
         <!-- 1. a qubit you can play with -->
@@ -439,7 +427,7 @@
             <circle class="q-tip" cx="90" cy="26" r="7" fill="var(--c-magenta)" stroke="currentColor" stroke-width="1.4" />
           </svg>
           <div class="lab-side">
-            <p class="lab-title"><b>fig. 2</b> · a qubit. press a gate, then measure.</p>
+            <p class="lab-title"><b>fig. 1</b> · a qubit. press a gate, then measure.</p>
             <div class="gates">
               <button type="button" data-gate="H" title="Hadamard: makes a 50/50 superposition">H</button>
               <button type="button" data-gate="X" title="X: flips 0 and 1">X</button>
@@ -473,7 +461,7 @@
             </g>
           </svg>
           <div class="lab-side">
-            <p class="lab-title"><b>fig. 3</b> · a spectrum, sketched. tap a circle.</p>
+            <p class="lab-title"><b>fig. 2</b> · a spectrum, sketched. tap a circle.</p>
             <p class="sp-note" aria-live="polite">Each peak is light the molecule absorbs because a bond vibrates at that frequency. In my PhD I calculate these with quantum mechanics and compare them with measured spectra.</p>
             <p class="lab-hint">an illustrative FT-IR sketch, not my data.</p>
           </div>
@@ -481,42 +469,6 @@
         <button class="star" style="--x: 96%; --y: 2%" aria-label="Hidden photon 3"><svg><use href="#star" /></svg></button>
       </div>
 
-      <div class="wrap">
-        <ul class="snaps reveal" aria-label="At the desk">
-          <li class="snap" style="--r: -3deg; --hl2: var(--c-orange)">
-            <picture>
-              <source type="image/webp" srcset="img/desk-office-480.webp 480w, img/desk-office-900.webp 900w" sizes="(min-width: 760px) 250px, 62vw" />
-              <img src="img/desk-office-900.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Ajmal working on a sticker-covered laptop at an office desk, a notebook open beside him." />
-            </picture>
-            <p>where the calculations happen</p>
-          </li>
-          <li class="snap" style="--r: 2deg; --hl2: var(--c-green)">
-            <picture>
-              <source type="image/webp" srcset="img/desk-home-480.webp 480w, img/desk-home-900.webp 900w" sizes="(min-width: 760px) 250px, 62vw" />
-              <img src="img/desk-home-900.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Ajmal at home, chin on hand, reading his laptop screen." />
-            </picture>
-            <p>thinking it through at home</p>
-          </li>
-        </ul>
-      </div>
-      <figure class="machine wrap reveal" data-machine="cantilever">
-        <svg viewBox="0 0 300 170" role="img" aria-label="A hand-drawn cantilever beam that bends under a sliding load">
-          <g fill="none" stroke="currentColor" stroke-width="2.2" filter="url(#wobble)">
-            <path d="M24 20 V150" />
-            <path d="M24 30 l-12 10 M24 50 l-12 10 M24 70 l-12 10 M24 90 l-12 10 M24 110 l-12 10 M24 130 l-12 10" stroke-width="1.4" />
-          </g>
-          <path class="beam-shadow" d="" fill="none" stroke="var(--c-orange)" stroke-width="12" stroke-linecap="round" opacity=".55" filter="url(#crayon)" />
-          <path class="beam" d="" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
-          <path class="beam-rest" d="M24 60 H268" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 5" opacity=".45" />
-          <g class="load">
-            <line x1="0" y1="0" x2="0" y2="18" stroke="currentColor" stroke-width="1.6" />
-            <g filter="url(#crayon)"><path d="M-14 18 h28 l-4 22 h-20 z" fill="var(--c-green)" /></g>
-            <text x="0" y="34" class="fig-label dark" text-anchor="middle">P</text>
-          </g>
-          <text class="fig-label readout" x="268" y="150" text-anchor="end">δ = 0 mm</text>
-        </svg>
-        <figcaption><b>fig. 4</b> · cantilever. the load slides out as you read; δ = Pa²(3L − a) / 6EI at the tip.</figcaption>
-      </figure>
     </section>
 
     <!-- QuantumX -->
@@ -592,34 +544,18 @@
         <div class="reveal">
           <h3>Teaching</h3>
           <p>I make small interactive physics tools for classrooms: a qubit, the double slit, a pendulum and more. <a class="more" href="https://edu.ajmal.science/">edu.ajmal.science →</a></p>
-          <ul class="timeline">
-            <li><span class="y">2025 – now</span> Quantum Access School, QuantumX</li>
-            <li><span class="y">2025</span> Started Kerala's first school-level quantum computing track (Steyp, School Scientists). Python and IBM Quantum for 500+ students in grades 8–12.</li>
-            <li><span class="y">2023 – 25</span> Physics education research and curriculum, Talrop</li>
-            <li><span class="y">2023</span> Assistant Professor (ad hoc), Engineering Physics, Government Engineering College Wayanad</li>
-            <li><span class="y">2022 – 23</span> Head of Physics, The Elegant College of Arts and Science, Palakkad. Mentored 11 undergraduate research projects.</li>
-            <li><span class="y">2020 – now</span> Q. Enthusiasts Kerala: quantum computing taught in Malayalam</li>
-          </ul>
+          <p>I've taught physics in colleges, led a physics department, and started a school-level quantum computing track in Kerala. These days I teach at QuantumX's Quantum Access School. The longer story is on <a href="https://careers.ajmal.science/#path">careers.ajmal.science</a>.</p>
           <p>The groups I run are open to anyone: <a class="more" href="https://community.ajmal.science/">community.ajmal.science →</a></p>
         </div>
 
+
         <div class="reveal">
-          <h3>Talks</h3>
+          <h3>Talks and science communication</h3>
           <ul class="list">
             <li>
               <span class="t">Digital Divide in Quantum Education</span>
-              <span class="m">Quantum Universal Education, online · 2021</span>
+              <span class="m">talk · Quantum Universal Education, online · 2021</span>
             </li>
-            <li>
-              <span class="t">Conference talks on quantum communication and DFT</span>
-              <span class="m">see <a href="#research">Research</a></span>
-            </li>
-          </ul>
-        </div>
-
-        <div class="reveal">
-          <h3>Science communication</h3>
-          <ul class="list">
             <li>
               <span class="t">Qiskit Advocate</span>
               <span class="m">IBM Quantum · 2026</span>
@@ -638,7 +574,7 @@
               <line class="gw-head" x1="10" y1="6" x2="10" y2="74" stroke="var(--c-magenta)" stroke-width="2" style="opacity:0" />
             </svg>
             <figcaption>
-              <b>fig. 5</b> · a chirp. <button type="button" class="gw-play">▶ hear it</button><br />
+              <b>fig. 3</b> · a chirp. <button type="button" class="gw-play">▶ hear it</button><br />
               the shape of GW150914, the first gravitational wave LIGO detected: two black holes, 36 and 29 times the Sun's mass,
               merging about 1.3 billion years ago. The real signal swept from about 35 to 250 Hz in a fifth of a second.
               This one is slowed to one second.
@@ -666,36 +602,6 @@
           </li>
         </ul>
       </div>
-      <!-- 4. a pendulum you can drag -->
-      <figure class="lab wrap reveal" id="pendulum">
-        <svg viewBox="0 0 300 160" role="img" aria-label="A pendulum. Drag the bob and let go to watch it swing.">
-          <path d="M110 14 L150 15 L190 14" fill="none" stroke="currentColor" stroke-width="2.2" filter="url(#wobble)" />
-          <path d="M120 14 l-8 -8 M140 14 l-8 -8 M160 14 l-8 -8 M180 14 l-8 -8" stroke="currentColor" stroke-width="1.3" />
-          <path class="p-trail" d="" fill="none" />
-          <line class="p-rod" x1="150" y1="14" x2="150" y2="134" stroke="currentColor" stroke-width="1.8" />
-          <circle class="p-bob" cx="150" cy="134" r="13" fill="var(--c-orange)" stroke="currentColor" stroke-width="1.8" tabindex="0" aria-label="Pendulum bob. Drag it, or use the arrow keys to push it." />
-        </svg>
-        <figcaption><b>fig. 6</b> · pendulum, L = 0.5 m. <span class="p-out" aria-live="polite"></span>
-          <span class="lab-hint">pull it far and the period gets longer than the formula says. the formula is only exact for small swings.</span></figcaption>
-      </figure>
-      <figure class="machine wrap reveal" data-machine="lever">
-        <svg viewBox="0 0 300 170" role="img" aria-label="A hand-drawn seesaw lever balancing research and teaching">
-          <g class="arm">
-            <path d="M30 100 L150 101.5 L270 100" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none" filter="url(#wobble)" />
-            <g filter="url(#crayon)">
-              <rect x="34" y="68" width="62" height="30" rx="4" fill="var(--c-cyan)" />
-              <rect x="204" y="64" width="62" height="34" rx="4" fill="var(--c-orange)" />
-            </g>
-            <text x="65" y="89" class="fig-label dark" text-anchor="middle">research</text>
-            <text x="235" y="87" class="fig-label dark" text-anchor="middle">teaching</text>
-          </g>
-          <g filter="url(#wobble)">
-            <path d="M150 102 L132 140 H168 Z" fill="var(--c-yellow)" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
-            <path d="M100 140 H200" stroke="currentColor" stroke-width="2.2" />
-          </g>
-        </svg>
-        <figcaption><b>fig. 7</b> · first-class lever. it tips as you scroll; the balance keeps moving.</figcaption>
-      </figure>
     </section>
 
     <!-- Writing -->
@@ -718,21 +624,6 @@
         </div>
 
       </div>
-      <figure class="lab wrap reveal" id="double-slit">
-        <div class="ds-box">
-          <canvas aria-label="Screen where particles land after passing through two slits"></canvas>
-        </div>
-        <figcaption>
-          <b>fig. 8</b> · double slit. particles go through one at a time, and still build up stripes.
-          <span class="ds-btns">
-            <button type="button" data-ds="1">fire one</button>
-            <button type="button" data-ds="many">fire 400</button>
-            <button type="button" data-ds="slit" aria-pressed="false">cover one slit</button>
-            <button type="button" data-ds="clear">clear</button>
-          </span>
-          <span class="ds-n" aria-live="polite">0 particles</span>
-        </figcaption>
-      </figure>
     </section>
 
     <!-- Contact -->
@@ -787,7 +678,7 @@
             <text x="276" y="146" class="fig-label" text-anchor="middle">inbox</text>
           </g>
         </svg>
-        <figcaption><b>fig. 9</b> · catapult. <button type="button" class="launch">launch a hello</button> <span class="launch-note" aria-live="polite"></span>
+        <figcaption><b>fig. 4</b> · catapult. <button type="button" class="launch">launch a hello</button> <span class="launch-note" aria-live="polite"></span>
           <span class="real-one"><a href="mailto:ajmal1729@gmail.com?subject=Hello">send me an email</a> · <a href="https://consult.ajmal.science/">book a call</a></span></figcaption>
       </figure>
     </section>
