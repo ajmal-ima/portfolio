@@ -569,3 +569,9 @@ main { overflow-x: clip; }
 .tiles a:focus-visible { outline: 3px solid var(--c-cyan); outline-offset: 3px; }
 @media (min-width: 760px) { .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; } }
 @media (prefers-reduced-motion: reduce) { .tiles a { transition: none; } .tiles a:hover { transform: none; } }
+
+/* writing: linked post titles in the notebook list style */
+.posts a.t { color: var(--ink); text-decoration-color: color-mix(in srgb, var(--hl) 70%, transparent); text-decoration-thickness: 2px; }
+.posts a.t:hover { color: var(--link); }
+.posts a.t::after { content: " ↗"; color: var(--soft); font-size: .85em; }
+.posts + p { margin-top: 1.4rem; }
