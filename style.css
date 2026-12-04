@@ -461,7 +461,9 @@ h3 { font-size: 1.05rem; font-weight: 600; margin: 1.8rem 0 .5rem; }
 
 /* lab figures */
 .lab { margin-top: 2.2rem; color: var(--ink); }
-.lab svg { display: block; width: 100%; max-width: 300px; height: auto; overflow: visible; touch-action: none; }
+/* touch-action: let the page scroll when a finger lands on a figure (only the pendulum bob takes drags) */
+.lab svg { display: block; width: 100%; max-width: 300px; height: auto; overflow: visible; touch-action: manipulation; }
+.p-bob { touch-action: none; }
 #spectrum svg { max-width: 360px; }
 .lab-side, .lab figcaption { font-size: .98rem; margin-top: .4rem; }
 .lab-title, .lab figcaption > b { font-family: var(--hand); font-size: 1.3rem; }
