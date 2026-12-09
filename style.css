@@ -577,3 +577,41 @@ main { overflow-x: clip; }
 .posts a.t:hover { color: var(--link); }
 .posts a.t::after { content: " ↗"; color: var(--soft); font-size: .85em; }
 .posts + p { margin-top: 1.4rem; }
+
+/* ---------- met along the way ---------- */
+.met-feature { display: grid; gap: 2.4rem; margin-top: 1.6rem; }
+.met-card {
+  position: relative; background: #fff; color: #23211e;
+  border: 2px solid #23211e; border-radius: 14px 6px 12px 8px / 8px 12px 6px 14px;
+  box-shadow: 6px 6px 0 var(--hl2, var(--c-yellow));
+  padding: 12px; transform: rotate(var(--r, 0deg));
+}
+.js .met-card.reveal.in { transform: rotate(var(--r, 0deg)); }
+.met-card::before { /* washi tape */
+  content: ""; position: absolute; top: -13px; left: 50%; width: 84px; height: 24px; margin-left: -42px;
+  background: color-mix(in srgb, var(--hl2, var(--c-yellow)) 75%, transparent); transform: rotate(-3deg);
+  filter: url(#crayon);
+}
+.met-card picture { display: block; background: color-mix(in srgb, var(--hl2) 14%, #f3efe6); }
+.met-card img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 4.4; object-fit: cover; object-position: 50% 30%; }
+.met-text { padding: .9rem .3rem .2rem; }
+.met-tag {
+  display: inline-block; font-family: var(--hand); font-size: 1.25rem; line-height: 1.2;
+  background: color-mix(in srgb, var(--hl2, var(--c-yellow)) 55%, transparent); padding: 0 .45rem; transform: rotate(-1deg);
+}
+.met-card h3 { font-family: var(--hand); font-size: 1.9rem; font-weight: 700; margin: .3rem 0 .4rem; }
+.met-card p { color: #3a3733; }
+.met-card a { color: #3b4fa0; }
+.met-note { margin-top: 2.6rem; }
+@media (min-width: 760px) {
+  .met-feature { grid-template-columns: 1fr 1fr; gap: 3rem; max-width: 860px; margin-left: auto; margin-right: auto; }
+}
+@media (min-width: 760px) {
+  .met-snaps { grid-template-columns: 1.9fr 1.6fr 1fr 1fr; max-width: 980px; margin-left: auto; margin-right: auto; }
+  .met-snaps .snap img { height: 260px; }
+}
+.met-card--side { margin: 2.6rem auto 0; max-width: 860px; }
+@media (min-width: 760px) {
+  .met-card--side { display: grid; grid-template-columns: 220px 1fr; gap: 1.4rem; align-items: center; }
+  .met-card--side img { aspect-ratio: 3 / 4; }
+}
