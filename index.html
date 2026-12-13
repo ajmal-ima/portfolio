@@ -44,65 +44,137 @@
 
   <!-- Structured data: tells search engines who this page is about -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://ajmal.science/#website",
-        "url": "https://ajmal.science/",
-        "name": "ajmal.science",
-        "inLanguage": "en-IN",
-        "about": { "@id": "https://ajmal.science/#person" }
-      },
-      {
-        "@type": "ProfilePage",
-        "@id": "https://ajmal.science/#page",
-        "url": "https://ajmal.science/",
-        "name": "Ajmal Ibn Mohammed Althaf",
-        "isPartOf": { "@id": "https://ajmal.science/#website" },
-        "mainEntity": { "@id": "https://ajmal.science/#person" },
-        "dateModified": "2026-11-24"
-      },
-      {
-        "@type": "Person",
-        "@id": "https://ajmal.science/#person",
-        "name": "Ajmal Ibn Mohammed Althaf",
-        "givenName": "Ajmal",
-        "url": "https://ajmal.science/",
-        "image": "https://ajmal.science/img/portrait-900.jpg",
-        "jobTitle": ["Physicist", "Co-founder, CEO and Scientific Lead at QuantumX"],
-        "description": "Physicist from Kerala, India. Part-time PhD researcher in molecular quantum mechanics, physics and quantum computing teacher, Qiskit Advocate, and co-founder of QuantumX.",
-        "worksFor": { "@type": "Organization", "name": "QuantumX", "url": "https://quantumx.ventures/" },
-        "affiliation": { "@type": "CollegeOrUniversity", "name": "Kalasalingam Academy of Research and Education" },
-        "alumniOf": [
-          { "@type": "CollegeOrUniversity", "name": "Vellore Institute of Technology" },
-          { "@type": "CollegeOrUniversity", "name": "University of Calicut" }
-        ],
-        "knowsAbout": ["Physics", "Molecular quantum mechanics", "Spectroscopy", "Quantum computing", "Quantum communication", "Decoherence", "Qiskit", "Physics education"],
-        "knowsLanguage": ["ml", "en", "hi", "ar", "ta", "fr"],
-        "homeLocation": { "@type": "Place", "name": "Kerala, India" },
-        "email": "mailto:ajmal@mail.instinct.com",
-        "sameAs": [
-          "https://www.linkedin.com/in/ajmal-ima",
-          "https://www.instagram.com/ajmalqx",
-          "https://github.com/ajmal-ima",
-          "https://www.youtube.com/@ajmal1",
-          "https://x.com/ajmalphyx",
-          "https://www.researchgate.net/profile/Ajmal-Ibn-Mohammed-Althaf",
-          "https://link.ajmal.science/"
-        ],
-        "subjectOf": [
-          { "@type": "WebSite", "name": "edu", "url": "https://edu.ajmal.science/" },
-          { "@type": "WebSite", "name": "research", "url": "https://research.ajmal.science/" },
-          { "@type": "WebSite", "name": "labs", "url": "https://labs.ajmal.science/" },
-          { "@type": "WebSite", "name": "community", "url": "https://community.ajmal.science/" },
-          { "@type": "WebSite", "name": "careers", "url": "https://careers.ajmal.science/" },
-          { "@type": "WebSite", "name": "consult", "url": "https://consult.ajmal.science/" }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ajmal.science/#website",
+      "url": "https://ajmal.science/",
+      "name": "ajmal.science",
+      "inLanguage": "en-IN",
+      "about": {
+        "@id": "https://ajmal.science/#person"
       }
-    ]
-  }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://ajmal.science/#page",
+      "url": "https://ajmal.science/",
+      "name": "Ajmal Ibn Mohammed Althaf",
+      "isPartOf": {
+        "@id": "https://ajmal.science/#website"
+      },
+      "mainEntity": {
+        "@id": "https://ajmal.science/#person"
+      },
+      "dateModified": "2026-11-24"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ajmal.science/#person",
+      "name": "Ajmal Ibn Mohammed Althaf",
+      "givenName": "Ajmal",
+      "url": "https://ajmal.science/",
+      "image": "https://ajmal.science/img/portrait-900.jpg",
+      "jobTitle": [
+        "Physicist",
+        "Co-founder, CEO and Scientific Lead at QuantumX"
+      ],
+      "description": "Physicist from Kerala, India. Part-time PhD researcher in molecular quantum mechanics, physics and quantum computing teacher, Qiskit Advocate, and co-founder of QuantumX.",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "QuantumX",
+        "url": "https://quantumx.ventures/"
+      },
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Kalasalingam Academy of Research and Education"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Vellore Institute of Technology"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Calicut"
+        }
+      ],
+      "knowsAbout": [
+        "Physics",
+        "Molecular quantum mechanics",
+        "Spectroscopy",
+        "Quantum computing",
+        "Quantum communication",
+        "Decoherence",
+        "Qiskit",
+        "Physics education"
+      ],
+      "knowsLanguage": [
+        "ml",
+        "en",
+        "hi",
+        "ar",
+        "ta",
+        "fr"
+      ],
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Kerala, India"
+      },
+      "email": "mailto:ajmal@mail.instinct.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/ajmal-ima",
+        "https://www.instagram.com/ajmalqx",
+        "https://github.com/ajmal-ima",
+        "https://www.youtube.com/@ajmal1",
+        "https://x.com/ajmalphyx",
+        "https://www.researchgate.net/profile/Ajmal-Ibn-Mohammed-Althaf",
+        "https://link.ajmal.science/",
+        "https://edu.ajmal.science/",
+        "https://research.ajmal.science/",
+        "https://labs.ajmal.science/",
+        "https://community.ajmal.science/",
+        "https://careers.ajmal.science/",
+        "https://consult.ajmal.science/",
+        "https://ajmal-ima.github.io/"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebSite",
+          "name": "edu",
+          "url": "https://edu.ajmal.science/"
+        },
+        {
+          "@type": "WebSite",
+          "name": "research",
+          "url": "https://research.ajmal.science/"
+        },
+        {
+          "@type": "WebSite",
+          "name": "labs",
+          "url": "https://labs.ajmal.science/"
+        },
+        {
+          "@type": "WebSite",
+          "name": "community",
+          "url": "https://community.ajmal.science/"
+        },
+        {
+          "@type": "WebSite",
+          "name": "careers",
+          "url": "https://careers.ajmal.science/"
+        },
+        {
+          "@type": "WebSite",
+          "name": "consult",
+          "url": "https://consult.ajmal.science/"
+        }
+      ]
+    }
+  ]
+}
   </script>
   <script defer src="/gc.js"></script>
   <script defer data-goatcounter="https://ajmalscience.goatcounter.com/count" src="/count.js"></script>
